@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaira - Fashion Store Ecommerce Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Marcellus&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===========================
+         HEADER
+    =========================== -->
+    <header class="site-header">
+        <div class="container-xl">
+            <div class="header-inner">
+                <!-- Logo -->
+                <a href="./index.html" class="header-logo">KAIRA</a>
+
+                <!-- Nav -->
+                <nav class="header-nav">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#shop" class="nav-link">Shop</a>
+                    <a href="#blog" class="nav-link">Blog</a>
+                    <a href="#pages" class="nav-link">Pages</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Utility -->
+                <div class="header-utils">
+                    <a href="#" class="util-link"><span>Wishlist (0)</span> <i class="bi bi-heart"></i></a>
+                    <a href="#" class="util-link"><span>Cart (0)</span> <i class="bi bi-bag"></i></a>
+                    <a href="#" class="util-icon"><i class="fa-regular fa-user"></i></a>
+                    <a href="#" class="util-icon"><i class="bi bi-search"></i></a>
+                    <a href="#" class="util-icon"><i class="fa-solid fa-bars"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===========================
+           HERO / NEW COLLECTIONS
+      =========================== -->
+        <section class="section-collections" id="home">
+            <div class="collections-inner">
+                <h2 class="collections-heading">New Collections</h2>
+
+                <!-- Carousel wrapper -->
+                <div class="collections-carousel-wrap">
+                    <!-- Arrow Left -->
+                    <button class="carousel-arrow arrow-left" id="collArrowPrev" aria-label="Previous">
+                        <i class="bi bi-arrow-left"></i>
+                    </button>
+
+                    <!-- Track -->
+                    <div class="collections-track-outer">
+                        <div class="collections-track" id="collectionsTrack">
+
+                            <div class="collection-card">
+                                <div class="collection-img-wrap">
+                                    <img src="./assets/images/out-crop-sweater.png" alt="Out Crop Sweater" />
+                                    <div class="card-hover-actions">
+                                        <button class="btn-quick-add">Quick Add</button>
+                                    </div>
+                                </div>
+                                <div class="collection-info">
+                                    <h3 class="product-name">Out Crop Sweater</h3>
+                                    <p class="product-desc">We offer a wide range of fashion pieces, from casual
+                                        everyday wear to elegant evening attire.</p>
+                                    <div class="product-price-row">
+                                        <span class="product-price">$120.00</span>
+                                        <a href="#" class="discover-link">Discover Now <i
+                                                class="bi bi-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="collection-card">
+                                <div class="collection-img-wrap">
+                                    <img src="./assets/images/soft-leather-jeans.png" alt="Soft Leather Jackets" />
+                                    <div class="card-hover-actions">
+                                        <button class="btn-quick-add">Quick Add</button>
+                                    </div>
+                                </div>
+                                <div class="collection-info">
+                                    <h3 class="product-name">Soft Leather Jackets</h3>
+                                    <p class="product-desc">We offer a wide range of fashion pieces, from casual
+                                        everyday wear to elegant evening attire.</p>
+                                    <div class="product-price-row">
+                                        <span class="product-price">$245.00</span>
+                                        <a href="#" class="discover-link">Discover Now <i
+                                                class="bi bi-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="collection-card">
+                                <div class="collection-img-wrap">
+                                    <img src="./assets/images/soft-leather-jeans-1.png" alt="Soft Leather Jackets" />
+                                    <div class="card-hover-actions">
+                                        <button class="btn-quick-add">Quick Add</button>
+                                    </div>
+                                </div>
+                                <div class="collection-info">
+                                    <h3 class="product-name">Soft Leather Jackets</h3>
+                                    <p class="product-desc">We offer a wide range of fashion pieces, from casual
+                                        everyday wear to elegant evening attire.</p>
+                                    <div class="product-price-row">
+                                        <span class="product-price">$198.00</span>
+                                        <a href="#" class="discover-link">Discover Now <i
+                                                class="bi bi-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="collection-card">
+                                <div class="collection-img-wrap">
+                                    <img src="./assets/images/soft-leather-jeans.png" alt="Oversized Trench" />
+                                    <div class="card-hover-actions">
+                                        <button class="btn-quick-add">Quick Add</button>
+                                    </div>
+                                </div>
+                                <div class="collection-info">
+                                    <h3 class="product-name">Oversized Trench Coat</h3>
+                                    <p class="product-desc">We offer a wide range of fashion pieces, from casual
+                                        everyday wear to elegant evening attire.</p>
+                                    <div class="product-price-row">
+                                        <span class="product-price">$310.00</span>
+                                        <a href="#" class="discover-link">Discover Now <i
+                                                class="bi bi-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Arrow Right -->
+                    <button class="carousel-arrow arrow-right" id="collArrowNext" aria-label="Next">
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-features">
+            <div class="container-xl">
+                <div class="row g-0 features-row">
+
+                    <div class="col-6 col-md-3 feature-item">
+                        <div class="feature-icon-wrap"><i class="fa-regular fa-calendar"></i></div>
+                        <h4 class="feature-title">Book Appointment</h4>
+                        <p class="feature-desc">At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+                    </div>
+
+                    <div class="col-6 col-md-3 feature-item">
+                        <div class="feature-icon-wrap"><i class="bi bi-shop"></i></div>
+                        <h4 class="feature-title">Pick Up in Store</h4>
+                        <p class="feature-desc">At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+                    </div>
+
+                    <div class="col-6 col-md-3 feature-item">
+                        <div class="feature-icon-wrap"><i class="bi bi-gift"></i></div>
+                        <h4 class="feature-title">Special Packaging</h4>
+                        <p class="feature-desc">At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+                    </div>
+
+                    <div class="col-6 col-md-3 feature-item">
+                        <div class="feature-icon-wrap"><i class="bi bi-globe"></i></div>
+                        <h4 class="feature-title">Free global returns</h4>
+                        <p class="feature-desc">At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-category-grid" id="shop">
+            <div class="container-xl">
+                <div class="row g-3">
+
+                    <div class="col-md-4">
+                        <div class="category-card">
+                            <img src="./assets/images/ladka.png" alt="Category 1" />
+                            <div class="category-overlay">
+                                <a href="#" class="btn-shop-now">Shop for men</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="category-card">
+                            <img src="./assets/images/white-stree.png" alt="Category 2" />
+                            <div class="category-overlay">
+                                <a href="#" class="btn-shop-now">Shop for woman</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="category-card">
+                            <img src="./assets/images/perfume.png" alt="Category 3" />
+                            <div class="category-overlay">
+                                <a href="#" class="btn-shop-now">Shop Accessories</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-products">
+            <div class="container-xl">
+                <div class="section-header">
+                    <h2 class="section-title">Our New Arrivals</h2>
+                    <a href="#" class="view-all-link">View All Items <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <div class="products-carousel-wrap">
+                    <button class="carousel-arrow arrow-left" id="arrivalsArrowPrev" aria-label="Previous"><i
+                            class="bi bi-arrow-left"></i></button>
+
+                    <div class="products-track-outer">
+                        <div class="products-track" id="arrivalsTrack">
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Handmade-crop-sweater.png" alt="Handmade Knit Sweater" />
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <div class="qb-colors">
+                                                <span class="qb-color" style="background:#c8b4a0;"></span>
+                                                <span class="qb-color" style="background:#797979;"></span>
+                                                <span class="qb-color active" style="background:#2c2c2c;"></span>
+                                            </div>
+                                            <div class="qb-sizes">
+                                                <span class="qb-size">XS</span>
+                                                <span class="qb-size">S</span>
+                                                <span class="qb-size active">M</span>
+                                                <span class="qb-size">L</span>
+                                            </div>
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Handmade Knit Sweater</h3>
+                                    <span class="product-card-price">$96.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Dark-florish-onepiece1.png" alt="Dark Floral Overalls" />
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <div class="qb-colors">
+                                                <span class="qb-color" style="background:#c8b4a0;"></span>
+                                                <span class="qb-color active" style="background:#2c2c2c;"></span>
+                                            </div>
+                                            <div class="qb-sizes">
+                                                <span class="qb-size">XS</span>
+                                                <span class="qb-size active">S</span>
+                                                <span class="qb-size">M</span>
+                                                <span class="qb-size">L</span>
+                                            </div>
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Dark Floral Overalls</h3>
+                                    <span class="product-card-price">$112.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Baggy-shirt.png" alt="baggy Shirt" />
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <div class="qb-colors">
+                                                <span class="qb-color active" style="background:#e8e0d4;"></span>
+                                                <span class="qb-color" style="background:#888;"></span>
+                                            </div>
+                                            <div class="qb-sizes">
+                                                <span class="qb-size">S</span>
+                                                <span class="qb-size active">M</span>
+                                                <span class="qb-size">L</span>
+                                                <span class="qb-size">XL</span>
+                                            </div>
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Baggy Shirt</h3>
+                                    <span class="product-card-price">$58.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Cotton-off-white-shirt.png"
+                                        alt="Cotton Off White Shirt" />
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <div class="qb-colors">
+                                                <span class="qb-color active" style="background:#f0ede8;"></span>
+                                                <span class="qb-color" style="background:#c0b8ac;"></span>
+                                            </div>
+                                            <div class="qb-sizes">
+                                                <span class="qb-size">XS</span>
+                                                <span class="qb-size">S</span>
+                                                <span class="qb-size active">M</span>
+                                                <span class="qb-size">L</span>
+                                            </div>
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Cotton Off White Shirt</h3>
+                                    <span class="product-card-price">$76.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/sweater-wali-ladki.png" alt="Wool Blend Coat" />
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <div class="qb-colors">
+                                                <span class="qb-color active" style="background:#d0c8bc;"></span>
+                                                <span class="qb-color" style="background:#3c3c3c;"></span>
+                                            </div>
+                                            <div class="qb-sizes">
+                                                <span class="qb-size">S</span>
+                                                <span class="qb-size active">M</span>
+                                                <span class="qb-size">L</span>
+                                            </div>
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Wool Blend Coat</h3>
+                                    <span class="product-card-price">$289.00</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="carousel-arrow arrow-right" id="arrivalsArrowNext" aria-label="Next"><i
+                            class="bi bi-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-winter">
+            <div class="container-xl">
+                <div class="winter-grid">
+                    <div class="winter-image">
+                        <img src="./assets/images/ladki-2.png" alt="Classic Winter Collection" />
+                    </div>
+                    <div class="winter-content">
+                        <h2 class="winter-heading">Classic Winter Collection</h2>
+                        <p class="winter-text">Dignissim lacus, turpis ut suspendisse vel tellus. Turpis purus, gravida
+                            orci, fringilla a. Ac sed eu fringilla odio mi. Consequat pharetra at magna imperdiet cursus
+                            ac faucibus sit libero. Ultricies quam nunc, lorem sit lorem urna, pretium aliquam ut. In
+                            vel, quis donec dolor id in. Pulvinar commodo mollis diam sed facilisis at cursus imperdiet
+                            cursus ac faucibus sit faucibus sit libero.</p>
+                        <a href="#" class="btn-winter">Shop Collections</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+           BEST SELLING ITEMS
+      =========================== -->
+        <section class="section-products">
+            <div class="container-xl">
+                <div class="section-header">
+                    <h2 class="section-title">Best Selling Items</h2>
+                    <a href="#" class="view-all-link">View All Products <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <div class="products-carousel-wrap">
+                    <button class="carousel-arrow arrow-left" id="bestArrowPrev" aria-label="Previous"><i
+                            class="bi bi-arrow-left"></i></button>
+
+                    <div class="products-track-outer">
+                        <div class="products-track" id="bestTrack">
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Dark-florish-onepiece.png" alt="Dark Floral Overalls" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Dark Floral Overalls</h3>
+                                    <span class="product-card-price">$112.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Dark-florish-onepiece-1.png"
+                                        alt="Dark Floral Overalls 2" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Dark Floral Overalls</h3>
+                                    <span class="product-card-price">$98.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/baggy-shirt-1.png" alt="Baggy Shirt" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Baggy Shirt</h3>
+                                    <span class="product-card-price">$64.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/Cotton-off-white-1.png" alt="Cotton Off White Shirt" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Cotton Off White Shirt</h3>
+                                    <span class="product-card-price">$76.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/white-stree.png" alt="Linen Summer Dress" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Linen Summer Dress</h3>
+                                    <span class="product-card-price">$134.00</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="carousel-arrow arrow-right" id="bestArrowNext" aria-label="Next"><i
+                            class="bi bi-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+           VIDEO SECTION
+      =========================== -->
+        <section class="section-video">
+            <div class="container-xl">
+                <div class="video-bg">
+                    <img src="./assets/images/faaahh.png" alt="Fashion Campaign Video" />
+                    <div class="video-overlay"></div>
+                    <button class="video-play-btn" aria-label="Play video">
+                        <img src="./assets/images/Text.png" alt="Play video ring" />
+                        <span class="video-play-icon"><i class="bi bi-play-fill"></i></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-testimonials">
+            <div class="container-xl">
+                <span class="testimonial-label">We Love Good Compliment</span>
+
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <!-- prev ghost -->
+                    <div class="testimonial-ghost ghost-left">
+                        <p>"Best fitted white denim shirt more than expected flexible and..."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>denim craze</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- active -->
+                    <div class="testimonial-main">
+                        <p class="testimonial-quote">"More than expected crazy soft, flexible and best fitted white
+                            simple denim shirt."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>casual way</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-ghost ghost-right">
+                        <p>"Best fitted white denim shirt more than expected flexible and..."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>denim craze</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-dots">
+                        <span class="t-dot active"></span>
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-products" id="pages">
+            <div class="container-xl">
+                <div class="section-header">
+                    <h2 class="section-title">You May Also Like</h2>
+                    <a href="#" class="view-all-link">View All Items <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <div class="products-carousel-wrap">
+                    <button class="carousel-arrow arrow-left" id="alsoArrowPrev" aria-label="Previous"><i
+                            class="bi bi-arrow-left"></i></button>
+
+                    <div class="products-track-outer">
+                        <div class="products-track" id="alsoTrack">
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/sweater-wali-ladki.png" alt="Dark Floral Overalls" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Dark Floral Overalls</h3>
+                                    <span class="product-card-price">$112.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/sweater-wali-ladki-1.png" alt="Dark Floral Overalls 2" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Dark Floral Overalls</h3>
+                                    <span class="product-card-price">$98.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/baggy-shirt-2.png" alt="Baggy Shirt" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Baggy Shirt</h3>
+                                    <span class="product-card-price">$64.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/udne-wali-ladki.png" alt="Cotton Off White Shirt" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Cotton Off White Shirt</h3>
+                                    <span class="product-card-price">$76.00</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <div class="product-img-wrap">
+                                    <img src="./assets/images/ladka-1.png" alt="Pleated Midi Skirt" />
+                                    <button class="btn-wishlist"><i class="bi bi-heart"></i></button>
+                                    <div class="product-hover-panel">
+                                        <div class="quick-buy-panel">
+                                            <button class="btn-add-cart">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <h3 class="product-card-name">Pleated Midi Skirt</h3>
+                                    <span class="product-card-price">$88.00</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="carousel-arrow arrow-right" id="alsoArrowNext" aria-label="Next"><i
+                            class="bi bi-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+           READ BLOG POSTS
+      =========================== -->
+        <section class="section-blog" id="blog">
+            <div class="container-xl">
+                <div class="section-header">
+                    <h2 class="section-title">Read Blog Posts</h2>
+                    <a href="#" class="view-all-link">View All Blog Posts <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <article class="blog-card">
+                            <div class="blog-img-wrap">
+                                <img src="./assets/images/fahh-2.png" alt="Blog Post 1" />
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-tag">Fashion / jul 11, 2022</span>
+                                <h3 class="blog-title">How to look outstanding in pastel</h3>
+                                <p class="blog-excerpt">Dignissim lacus, turpis ut suspendisse vel tellus. Turpis purus,
+                                    gravida orci, fringilla...</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="blog-card">
+                            <div class="blog-img-wrap">
+                                <img src="./assets/images/ladka-1.png" alt="Blog Post 2" />
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-tag">Fashion / jul 11, 2022</span>
+                                <h3 class="blog-title">Top 10 fashion trend for summer</h3>
+                                <p class="blog-excerpt">Fashion evolves continuously as designers push boundaries and
+                                    consumers embrace new trends.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="blog-card">
+                            <div class="blog-img-wrap">
+                                <img src="./assets/images/ladki-8.png" alt="Blog Post 3" />
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-tag">Fashion / jul 11, 2022</span>
+                                <h3 class="blog-title">Crazy Fashion with Unique Moment</h3>
+                                <p class="blog-excerpt">Turpis purus, gravida orci, fringilla dignissim lacus, turpis ut
+                                    suspendisse vel tellus...</p>
+
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+           BRAND LOGOS
+      =========================== -->
+        <section class="section-brands">
+            <div class="container-xl">
+                <div class="brands-row">
+                    <span class="brand-logo"><img src="./assets/images/logos/1.png" alt="logo"></span>
+                    <span class="brand-logo"><img src="./assets/images/logos/2.png" alt="logo"></span>
+                    <span class="brand-logo"><img src="./assets/images/logos/3.png" alt="logo"></span>
+                    <span class="brand-logo"><img src="./assets/images/logos/4.png" alt="logo"></span>
+                    <span class="brand-logo"><img src="./assets/images/logos/5.png" alt="logo"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+           NEWSLETTER
+      =========================== -->
+        <section class="section-newsletter">
+            <!-- <div class="newsletter-bg-text" aria-hidden="true">
+                <span>NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER</span>
+                <span>NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER</span>
+                <span>NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER</span>
+                <span>NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER</span>
+                <span>NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER</span>
+            </div> -->
+            <div class="container-xl">
+                <div class="newsletter-inner">
+                    <h2 class="newsletter-heading">SIGN UP FOR OUR NEWSLETTER</h2>
+                    <div class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your e-mail address" />
+                        <button class="btn-newsletter">SIGN UP</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+           INSTAGRAM FEED
+      =========================== -->
+        <section class="section-instagram">
+            <div class="container-xl">
+                <div class="instagram-header">
+                    <h2 class="insta-heading">Follow Us on Instagram</h2>
+                    <a href="#" class="insta-handle">@kaira.fashion</a>
+                </div>
+                <div class="instagram-grid">
+                    <a href="#" class="insta-item">
+                        <img src="./assets/images/ladki-5.png" alt="Instagram 1" />
+                        <div class="insta-overlay"><i class="bi bi-instagram"></i></div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="./assets/images/ladki-3.png" alt="Instagram 2" />
+                        <div class="insta-overlay"><i class="bi bi-instagram"></i></div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="./assets/images/ladkia.png" alt="Instagram 3" />
+                        <div class="insta-overlay"><i class="bi bi-instagram"></i></div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="./assets/images/ladki-6.png" alt="Instagram 4" />
+                        <div class="insta-overlay"><i class="bi bi-instagram"></i></div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="./assets/images/ladki-4.png" alt="Instagram 5" />
+                        <div class="insta-overlay"><i class="bi bi-instagram"></i></div>
+                    </a>
+                    <a href="#" class="insta-item">
+                        <img src="./assets/images/ladki-7.png" alt="Instagram 6" />
+                        <div class="insta-overlay"><i class="bi bi-instagram"></i></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="container-xl">
+            <div class="footer-grid">
+
+                <!-- Brand -->
+                <div class="footer-col footer-brand">
+                    <a href="#" class="footer-logo">KAIRA</a>
+                    <p class="footer-brand-text">Gravida massa volutpat aenean odio. Amet, turpis erat nullam fringilla
+                        elementum diam in. Nisi, purus vitae, ultrices nunc. Sit ac sit suscipit hendrerit.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-blogger-b"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Single item</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Help & info</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Track Your Order</a></li>
+                        <li><a href="#">Returns + Exchanges</a></li>
+                        <li><a href="#">Shipping + Delivery</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Find us easy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Contact Us</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-text">
+                            Do you have any questions or suggestions? <a
+                                href="mailto:kairafashionstore@gmail.com">kairafashionstore@gmail.com</a>
+                        </p>
+                        <p class="footer-contact-text footer-contact-phone">
+                            Do you need support? Give us a call.<br>
+                            <a href="tel:+43720115278">+43 720 11 52 78</a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <span class="footer-bottom-label">We ship with:</span>
+                    <div class="footer-bottom-logos">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                            <path d="M0 0h24v24H0z" fill="none" />
+                            <path fill="currentColor"
+                                d="m4.22 10.303l-.767 1.043h4.18c.21 0 .208.078.105.218c-.105.142-.28.39-.386.534c-.054.073-.154.207.171.207h1.71l.505-.69c.314-.426.028-1.312-1.095-1.312zm7.204 0l-1.475 2.002h5.39l1.473-2.002H14.61l-.843 1.146h-.985l.846-1.146h-2.203zm6.105 0l-1.474 2.002h2.334l1.472-2.002H17.53zm-12.845 1.3l-1.54 2.094h3.754c1.24 0 1.932-.844 2.145-1.136h-2.56c-.326 0-.226-.133-.172-.207c.107-.143.283-.388.388-.53c.104-.14.107-.22-.105-.22h-1.91zM0 12.562v.242h3.398l.176-.242zm9.762 0l-.836 1.136h2.203l.836-1.136zm3.185 0l-.836 1.136h2.203l.836-1.136zm2.918 0s-.159.22-.238.326c-.276.374-.033.81.87.81h3.538l.834-1.136zm5.408 0l-.177.242H24v-.242zM0 13.01v.24h3.068l.178-.24zm20.943 0l-.175.24H24v-.24zM0 13.457v.24h2.74l.176-.24zm20.615 0l-.177.24H24v-.24z" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 48 48">
+                            <path d="M0 0h48v48H0z" fill="none" />
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                d="M33.522 15.106H43.5m-15.397 1.798l-3.077 4.224a3.973 3.973 0 1 0-2.738 6.858a4.44 4.44 0 0 0 3.178-.96c1.069-.838 5.918-7.49 8.056-11.92" />
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                d="M43.5 15.106c-8.665 13.15-14.873 18.232-20.856 18.127s-9.564-4.123-9.564-9.227a9.202 9.202 0 0 1 14.942-7.23M9.3 23.067a12.12 12.12 0 0 1 3.726-8.017l-8.526.056m0 0l4.799 7.993" />
+                        </svg>
+
+                    </div>
+                    <span class="footer-bottom-label payment-label">Payment options:</span>
+                    <div class="footer-bottom-logos">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.13em" height="1em" viewBox="0 0 576 512">
+                            <path d="M0 0h576v512H0z" fill="none" />
+                            <path fill="currentColor"
+                                d="M470.1 231.3s7.6 37.2 9.3 45H446c3.3-8.9 16-43.5 16-43.5c-.2.3 3.3-9.1 5.3-14.9zM576 80v352c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V80c0-26.5 21.5-48 48-48h480c26.5 0 48 21.5 48 48M152.5 331.2L215.7 176h-42.5l-39.3 106l-4.3-21.5l-14-71.4c-2.3-9.9-9.4-12.7-18.2-13.1H32.7l-.7 3.1c15.8 4 29.9 9.8 42.2 17.1l35.8 135zm94.4.2L272.1 176h-40.2l-25.1 155.4zm139.9-50.8c.2-17.7-10.6-31.2-33.7-42.3c-14.1-7.1-22.7-11.9-22.7-19.2c.2-6.6 7.3-13.4 23.1-13.4c13.1-.3 22.7 2.8 29.9 5.9l3.6 1.7l5.5-33.6c-7.9-3.1-20.5-6.6-36-6.6c-39.7 0-67.6 21.2-67.8 51.4c-.3 22.3 20 34.7 35.2 42.2c15.5 7.6 20.8 12.6 20.8 19.3c-.2 10.4-12.6 15.2-24.1 15.2c-16 0-24.6-2.5-37.7-8.3l-5.3-2.5l-5.6 34.9c9.4 4.3 26.8 8.1 44.8 8.3c42.2.1 69.7-20.8 70-53M528 331.4L495.6 176h-31.1c-9.6 0-16.9 2.8-21 12.9l-59.7 142.5H426s6.9-19.2 8.4-23.3H486c1.2 5.5 4.8 23.3 4.8 23.3z" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1000 1000">
+                            <path d="M0 0h1000v1000H0z" fill="none" />
+                            <path fill="currentColor"
+                                d="M46.531 195C20.841 195 0 215.83 0 241.531V776.47C0 802.166 20.844 823 46.531 823H953.47c25.69 0 46.531-20.83 46.531-46.531V241.53c0-25.697-20.844-46.531-46.531-46.531H46.53zm281.375 75.594c57.081 0 109.505 19.859 150.656 53.031c-34.622 30.979-60.446 71.68-73.187 117.813h19.969c11.76-38.058 33.123-71.942 61.281-98.813c28.158 26.871 49.52 60.755 61.281 98.813h20.282c-12.918-45.89-38.778-86.348-73.375-117.125c41.23-33.593 93.86-53.72 151.187-53.72c132.291 0 239.531 107.252 239.531 239.563S778.291 749.719 646 749.719c-58.28 0-111.72-20.802-153.25-55.407c37.15-32.32 64.538-75.647 77.063-124.937H550.28c-11.121 41.37-33.505 78.165-63.656 106.938c-30.15-28.773-52.503-65.568-63.625-106.938h-18.594c12.598 48.576 39.628 91.297 76.219 123.313c-41.454 34.176-94.684 54.718-152.719 54.718c-132.29 0-239.53-106.736-239.53-238.406s107.24-238.406 239.531-238.406M628.031 439c-28.781 0-56.781 25.162-56.781 72.406c0 31.328 15.124 52 44.875 52c8.412.003 21.813-3.437 21.813-3.437l4.437-27.375s-12.23 6.187-20.625 6.187c-17.685 0-24.781-13.601-24.781-28.218c0-29.653 15.216-45.97 32.156-45.97c12.703 0 22.906 7.188 22.906 7.188l4.063-26.625S640.99 439 628.03 439zM870 441.313l-25.031.062l-5.375 32.938s-9.41-12.782-24.125-12.782c-22.88 0-41.938 27.18-41.938 58.438c0 20.177 10.143 39.968 30.938 39.968c14.958 0 23.25-10.28 23.25-10.28l-1.094 8.78h24.313zm-716.938.343l-19.937 117.406h24.031l15.188-88.53l2.25 88.53h17.187l32.063-88.53l-14.219 88.53h25.531l19.688-117.406h-39.5l-24.594 72.031l-1.281-72.03h-36.406zm251.063 7.625c-.543.545-14.531 81.207-14.531 91.031c0 14.546 8.153 21.043 19.625 20.938c8.22-.07 14.586-2.135 17.531-3c.308-.083.906-.25.906-.25l3.094-21c-1.682 0-4.16.719-6.344.719c-8.565 0-9.514-4.557-8.969-7.938l6.907-42.843h13.031l3.156-23.22H426.25l2.5-14.437zm290.469 11.813c-16.773 0-29.625 5.531-29.625 5.531l-3.563 21.563s10.615-4.407 26.657-4.407c9.108 0 15.78 1.042 15.78 8.625c0 4.606-.812 6.313-.812 6.313s-7.202-.625-10.531-.625c-21.152 0-43.375 9.27-43.375 37.156c0 21.972 14.589 27 23.625 27c17.258 0 24.7-11.465 25.094-11.5l-.813 9.563h21.532l9.625-69c.003-29.278-24.934-30.22-33.594-30.22zm-403.907.125c-16.834 0-29.75 5.531-29.75 5.531l-3.562 21.563s10.65-4.407 26.75-4.407c9.142 0 15.844 1.046 15.844 8.625c0 4.604-.813 6.313-.813 6.313s-7.223-.625-10.562-.625c-21.233 0-43.531 9.255-43.531 37.125c0 21.96 14.618 27 23.687 27c17.321 0 24.79-11.466 25.188-11.5l-.813 9.562h21.625l9.656-68.968c0-29.261-25.027-30.22-33.719-30.22zm76.375 0c-18.077 0-36.437 7.297-36.437 32.219c0 28.238 30.594 25.385 30.594 37.28c0 7.94-8.538 8.595-15.125 8.595c-11.4 0-21.651-3.939-21.688-3.75l-3.281 21.562c.59.183 6.938 3.031 27.438 3.031c5.504 0 36.968 1.398 36.968-31.375c0-30.639-29.125-24.566-29.125-36.875c0-6.128 4.729-8.062 13.406-8.062c3.446 0 16.72 1.094 16.72 1.094l3.062-21.782c0 .003-8.565-1.937-22.531-1.937zm113 0c-25.12.005-43.718 27.017-43.718 57.531c0 35.219 23.302 43.594 43.156 43.594c18.326 0 26.406-4.094 26.406-4.094l4.375-24.031s-13.941 6.125-26.531 6.125c-26.826 0-22.125-19.969-22.125-19.969h50.781s3.282-16.138 3.282-22.719c0-16.42-8.195-36.437-35.625-36.437zm90.97 1.031c-11.317 0-19.72 15.219-19.72 15.219l2.25-13.969h-23.5l-15.78 96.438h25.968c7.355-41.182 8.698-74.621 26.25-68.5c3.072-15.94 6.053-22.098 9.406-28.844c0 0-1.575-.344-4.875-.344zm210.405 0c-11.316 0-19.718 15.219-19.718 15.219l2.25-13.969h-23.5l-15.782 96.438h25.938c7.358-41.182 8.735-74.621 26.281-68.5c3.078-15.94 6.056-22.098 9.407-28.844c0 0-1.576-.344-4.875-.344zm-301.5 20.719c14.267 0 11.657 16.104 11.657 17.406H463.5c0-1.662 2.658-17.406 16.438-17.406zm339.47 1.875c9.08-.003 13.75 6.131 13.75 20.562c0 13.094-6.604 30.594-20.282 30.594c-9.078 0-13.344-7.497-13.344-19.25c0-19.218 8.792-31.906 19.875-31.906zm-124.782 32.812c3.704.005 4.47.365 5.094.532c-.09-.015-.107.002.25.062c.469 4.295-2.595 24.438-17.407 24.438c-7.637 0-9.593-6.073-9.593-9.657c0-6.988 3.638-15.375 21.656-15.375m-403.906.094c4.207.005 4.666.475 5.375.594c.47 4.293-2.606 24.406-17.469 24.406c-7.667 0-9.656-6.044-9.656-9.625c0-6.984 3.66-15.375 21.75-15.375" />
+                        </svg>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1em" viewBox="0 0 36 24">
+                            <path d="M0 0h36v24H0z" fill="none" />
+                            <path fill="currentColor"
+                                d="M33.6 24H2.4A2.4 2.4 0 0 1 0 21.6V2.4A2.4 2.4 0 0 1 2.4 0h31.2A2.4 2.4 0 0 1 36 2.4v19.2a2.4 2.4 0 0 1-2.4 2.4M14.032 10.325a.18.18 0 0 0-.142.07a.22.22 0 0 0-.063.15c0 .021.098.32.308.933l.454 1.326l.211.618q.355 1.04.371 1.106a14.6 14.6 0 0 0-1.259 1.828l-.038.07l-.002.025c0 .1.081.182.182.182l.027-.002h-.001h1.218a.34.34 0 0 0 .283-.159l.001-.001l4.032-5.819a.16.16 0 0 0 .033-.097l-.001-.015v.001a.22.22 0 0 0-.063-.15a.18.18 0 0 0-.141-.07h-1.219a.34.34 0 0 0-.284.159l-.001.001l-1.68 2.466l-.695-2.372a.334.334 0 0 0-.323-.254l-.026.001h.001zm13.978-.111h-.026c-.758 0-1.439.329-1.909.851l-.002.002a2.85 2.85 0 0 0-.8 1.982v.027v-.001q-.002.045-.002.098c0 .537.209 1.026.549 1.389l-.001-.001a1.96 1.96 0 0 0 1.468.554h-.005c.337-.004.657-.073.949-.197l-.016.006c.295-.111.545-.284.742-.504l.002-.002q-.015.084-.034.151l.002-.01a1 1 0 0 0-.032.188v.002q0 .252.206.253h1.091a.32.32 0 0 0 .348-.299v-.001l.648-4.127a.21.21 0 0 0-.047-.177a.2.2 0 0 0-.157-.08h-1.203c-.147 0-.24.175-.27.522a1.66 1.66 0 0 0-1.509-.627l.008-.001zm-17.963 0h-.028c-.757 0-1.438.329-1.906.851l-.002.002a2.85 2.85 0 0 0-.8 1.982v.027v-.001a2.02 2.02 0 0 0 .548 1.486l-.001-.001c.354.344.838.556 1.372.556l.096-.002h-.005c.332-.005.647-.074.934-.197l-.016.006c.299-.114.553-.286.758-.505l.001-.001c-.037.098-.06.212-.063.33v.002q.001.252.206.253h1.09a.32.32 0 0 0 .348-.299v-.001l.649-4.127a.21.21 0 0 0-.048-.175a.2.2 0 0 0-.157-.08H11.82c-.147 0-.24.175-.269.522a1.69 1.69 0 0 0-1.51-.628l.008-.001zM32.612 8l-.016-.001a.19.19 0 0 0-.19.174v.001l-1.028 6.578a.19.19 0 0 0 .047.181a.2.2 0 0 0 .154.071h1.05l.032.002a.3.3 0 0 0 .3-.3v-.002l1.026-6.465l.001-.022a.26.26 0 0 0-.053-.158v.001a.2.2 0 0 0-.14-.061L33.78 8h.001zm-11.67 0a.31.31 0 0 0-.348.299l-1.027 6.452a.21.21 0 0 0 .047.174a.19.19 0 0 0 .156.08h1.305a.25.25 0 0 0 .248-.204v-.002l.285-1.834a.3.3 0 0 1 .111-.205h.001a.5.5 0 0 1 .237-.103h.003c.081-.015.174-.023.269-.024h.001q.126 0 .3.016a3 3 0 0 0 .382.02a2.9 2.9 0 0 0 1.976-.773l-.002.002a2.86 2.86 0 0 0 .774-2.135v.008a1.53 1.53 0 0 0-.605-1.35l-.004-.003a2.73 2.73 0 0 0-1.6-.419h.006zM2.96 8a.3.3 0 0 0-.332.298V8.3L1.6 14.752a.21.21 0 0 0 .047.174a.19.19 0 0 0 .156.08h1.204a.31.31 0 0 0 .348-.299l.285-1.739a.3.3 0 0 1 .11-.205h.001a.5.5 0 0 1 .237-.103h.003a1.6 1.6 0 0 1 .268-.024h.001q.126 0 .3.016a3 3 0 0 0 .381.02c.763 0 1.457-.293 1.977-.773l-.002.002a2.86 2.86 0 0 0 .774-2.135v.008a1.53 1.53 0 0 0-.605-1.35l-.004-.003a2.73 2.73 0 0 0-1.593-.42h.006zm24.984 5.835l-.048.001a1.08 1.08 0 0 1-.698-.255l.002.001a.9.9 0 0 1-.286-.653l.001-.045v-.027c0-.374.151-.713.396-.959c.241-.247.577-.4.949-.4h.033h-.002l.034-.001c.269 0 .514.099.702.262l-.001-.001a.92.92 0 0 1 .294.674l-.001.048v-.002v.024c0 .369-.153.703-.4.94a1.34 1.34 0 0 1-.949.391h-.025h.001zm-17.979 0l-.05.001c-.262 0-.503-.096-.687-.255l.001.001a.9.9 0 0 1-.278-.651l.001-.047v-.027c0-.374.151-.713.396-.959c.241-.247.576-.4.948-.4h.035h-.002l.034-.001c.269 0 .514.099.702.262l-.001-.001a.92.92 0 0 1 .293.673l-.001.049v-.002v.035c0 .369-.153.701-.4.938a1.37 1.37 0 0 1-.954.384h-.036h.002zm11.907-2.56l.269-1.691a.19.19 0 0 1 .206-.173h-.001h.285l.061-.001q.26 0 .511.035l-.019-.002c.155.028.29.098.396.198a.6.6 0 0 1 .191.444l-.001.038v-.002a1.02 1.02 0 0 1-.346.901l-.001.001a1.86 1.86 0 0 1-1.05.24h.006l-.505.016zm-17.979 0l.269-1.691a.19.19 0 0 1 .206-.173h-.001h.3a1.77 1.77 0 0 1 .927.186l-.01-.005q.284.183.19.766a.9.9 0 0 1-.408.726l-.003.002a3.3 3.3 0 0 1-1.484.188z" />
+                        </svg>
+
+                    </div>
+                </div>
+                <p class="footer-copy">&copy; 2024 Kaira. All rights reserved. Designed by <strong
+                        style="color: black; font-size: 14px;">Prayash Jena</strong> </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
